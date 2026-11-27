@@ -1,0 +1,63 @@
+.section { background: #151a1c; padding-block: 115px 119px; }
+.intro { display: grid; grid-template-columns: .88fr 1fr; gap: 100px; align-items: end; margin-bottom: 57px; }
+.intro h2 { font-size: clamp(43px, 4.65vw, 68px); letter-spacing: -.063em; line-height: 1.07; margin: 25px 0 0; }
+.intro > p { max-width: 470px; color: #c1c6c4; font-size: 17px; line-height: 1.75; margin: 0 0 7px; }
+.founderGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.founder {
+  display: grid;
+  grid-template-columns: minmax(145px, .83fr) 1fr;
+  gap: 29px;
+  align-items: start;
+  padding-top: 21px;
+  border-top: 1px solid #495051;
+}
+.portrait {
+  position: relative;
+  aspect-ratio: .83;
+  min-height: 205px;
+  overflow: hidden;
+  border: 1px solid #495052;
+  background: repeating-linear-gradient(150deg, #343b3d 0, #343b3d 1px, #252c2e 1px, #252c2e 26px);
+}
+.portrait::after { content: ''; position: absolute; inset: 19px; border: 1px solid #87918c55; pointer-events: none; }
+.portrait::before {
+  content: '';
+  position: absolute;
+  right: -45px;
+  top: -60px;
+  width: 150px;
+  height: 300px;
+  border: 2px solid #d39a6c55;
+  border-radius: 50%;
+  transform: rotate(30deg);
+  pointer-events: none;
+}
+.portraitImage { object-fit: cover; }
+.portraitIndex, .portraitTag { position: absolute; z-index: 1; font-size: 10px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.portraitIndex { top: 13px; left: 18px; color: #d0a280; }
+.portraitTag { bottom: 18px; left: 18px; right: 18px; color: #ddd7cc; }
+.founderCopy h3 { font-size: 31px; line-height: 1.15; letter-spacing: -.04em; margin: 3px 0 4px; }
+.founderCopy .role { font-size: 10px; color: var(--color-copper-light); text-transform: uppercase; font-weight: 800; letter-spacing: .13em; margin: 0; }
+.founderCopy .description { color: #b9c0bd; font-size: 14px; line-height: 1.75; margin: 22px 0 0; }
+.founderCopy .note { font-size: 11px; color: #8e9895; margin-top: 16px; }
+@media (max-width: 1160px) {
+  .intro { gap: 70px; }
+  .founder { grid-template-columns: .9fr 1fr; gap: 18px; }
+  .founderCopy h3 { font-size: 27px; }
+}
+@media (max-width: 800px) {
+  .section { padding-block: 85px 92px; }
+  .intro { display: block; margin-bottom: 40px; }
+  .intro h2 { font-size: clamp(42px, 9vw, 63px); }
+  .intro > p { font-size: 16px; margin: 22px 0 0; }
+  .founderGrid { grid-template-columns: 1fr; gap: 36px; }
+  .founder { grid-template-columns: minmax(130px, .6fr) 1fr; gap: 20px; }
+  .portrait { min-height: 200px; max-height: 300px; }
+}
+@media (max-width: 450px) {
+  .founder { grid-template-columns: 43% 1fr; gap: 16px; }
+  .portrait { min-height: 186px; }
+  .founderCopy h3 { font-size: 23px; }
+  .founderCopy .description { font-size: 13px; line-height: 1.65; margin-top: 13px; }
+  .founderCopy .note { font-size: 10px; }
+}

@@ -1,0 +1,37 @@
+.section { background: #1c2224; padding-block: 125px 129px; }
+.header { display: flex; align-items: flex-end; justify-content: space-between; gap: 65px; margin-bottom: 54px; }
+.header h2 { font-size: clamp(46px, 5.1vw, 72px); line-height: 1.05; letter-spacing: -.06em; margin: 25px 0 0; max-width: 800px; }
+.header > p { max-width: 330px; color: #b8c0bd; font-size: 16px; margin: 0 0 3px; }
+.tabs { display: grid; grid-template-columns: 1fr 1fr; border-block: 1px solid #545b5b; }
+.tab { width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 4px solid transparent; color: #e6e8e4; padding: 29px 34px 30px 0; transition: background .2s, border-color .2s; }
+.tab + .tab { padding-left: 36px; border-left: 1px solid #545b5b; }
+.tab.active { border-bottom-color: var(--color-copper); background: linear-gradient(0deg, #c46b3813, transparent 45%); }
+.tabEyebrow { display: block; color: #bbbfbc; font-size: 10px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 8px; }
+.active .tabEyebrow { color: var(--color-copper-light); }
+.tab strong { font-size: clamp(21px, 2.4vw, 33px); letter-spacing: -.045em; line-height: 1.2; }
+.tabArrow { color: var(--color-copper-light); margin-left: 8px; }
+.panel { display: grid; grid-template-columns: .95fr 1fr; gap: 85px; align-items: start; padding-top: 52px; min-height: 330px; }
+.panel h3 { font-size: clamp(27px, 3vw, 42px); line-height: 1.17; letter-spacing: -.049em; margin: 0 0 22px; }
+.panel p { font-size: 16px; color: #c5cdca; line-height: 1.82; max-width: 530px; margin: 0 0 30px; }
+.actions { display: flex; flex-wrap: wrap; gap: 18px 30px; }
+.actions a { color: #f4f3ef; }
+.list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 28px; list-style: none; margin: 0; padding: 0; }
+.list li { font-size: 15px; color: #e0e2de; padding: 16px 0; border-bottom: 1px solid #505758; }
+.list li::before { content: '/'; font-weight: 850; color: var(--color-copper-light); padding-right: 12px; }
+@media (max-width: 800px) {
+  .section { padding-block: 88px 91px; }
+  .header { display: block; margin-bottom: 33px; }
+  .header h2 { font-size: clamp(45px, 9vw, 68px); }
+  .header > p { margin: 20px 0 0; }
+  .tab { padding: 23px 15px 23px 0; }
+  .tab + .tab { padding-left: 20px; }
+  .tab strong { display: block; font-size: 23px; }
+  .tabArrow { display: none; }
+  .tabEyebrow { font-size: 9px; }
+  .panel { display: block; padding-top: 36px; min-height: 0; }
+  .panel h3 { font-size: 34px; }
+  .panel p { font-size: 15px; }
+  .list { margin-top: 30px; }
+  .list li { font-size: 14px; }
+}
+@media (max-width: 450px) { .list { grid-template-columns: 1fr; } .tab strong { font-size: 20px; } }

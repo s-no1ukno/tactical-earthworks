@@ -1,0 +1,4 @@
+.root { padding-block: 120px; }
+.kicker { color: var(--color-copper-light); }
+.headline { font-size: clamp(40px, 6vw, 72px); line-height: 1.1; }
+.return { color: var(--color-copper-light); text-decoration: underline; }

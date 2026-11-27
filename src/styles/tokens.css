@@ -1,0 +1,32 @@
+:root {
+  /* Approved Tactical Earthworks V4 palette. */
+  --color-ink: #101214;
+  --color-ink-raised: #151a1c;
+  --color-steel: #1c2224;
+  --color-copper: #c46b38;
+  --color-copper-light: #e09a71;
+  --color-stone: #ece8df;
+  --color-paper: #f3f0e9;
+  --color-white: #f6f5f1;
+  --color-muted: #b9bfbd;
+  --color-border: #43494a;
+
+  --page-max-width: 1210px;
+  --page-gutter: 54px;
+  --header-height: 84px;
+  --section-space: 124px;
+  --text-body: 16px;
+  --font-main: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+}
+
+@media (max-width: 1160px) {
+  :root { --page-gutter: 36px; }
+}
+
+@media (max-width: 800px) {
+  :root {
+    --page-gutter: 20px;
+    --header-height: 69px;
+    --section-space: 86px;
+  }
+}

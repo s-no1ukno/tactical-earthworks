@@ -1,0 +1,10 @@
+.footer { background: #0c0f10; border-top: 1px solid #363b3c; padding: 45px 0; }
+.inner { display: flex; justify-content: space-between; align-items: center; gap: 35px; }
+.logo { filter: brightness(0) invert(1); width: 205px; height: auto; display: block; }
+.inner small { display: block; margin-top: 10px; color: #99a09b; font-size: 12px; }
+.inner nav { display: flex; gap: 23px; font-size: 12px; color: #c7ccc9; }
+.inner nav a:hover { color: var(--color-copper-light); }
+@media (max-width: 800px) {
+  .inner { display: block; }
+  .inner nav { margin-top: 23px; flex-wrap: wrap; }
+}

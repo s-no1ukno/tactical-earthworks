@@ -1,0 +1,9 @@
+.hero { padding-block: 110px 115px; background: radial-gradient(ellipse at 84% 35%, #272e2f, #101214 68%); border-bottom: 1px solid #3e4647; }
+.hero h1 { max-width: 920px; font-size: clamp(50px, 6vw, 88px); line-height: 1.06; letter-spacing: -.065em; margin: 30px 0 24px; }
+.hero p { color: #c5cdca; font-size: 18px; line-height: 1.8; max-width: 685px; margin: 0; }
+.action { margin-top: 35px; }
+@media (max-width: 800px) {
+  .hero { padding-block: 82px 86px; }
+  .hero h1 { font-size: clamp(45px, 9vw, 65px); }
+  .hero p { font-size: 16px; }
+}
